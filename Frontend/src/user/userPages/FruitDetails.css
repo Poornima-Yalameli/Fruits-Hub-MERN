@@ -1,0 +1,87 @@
+.fruit-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.fruit-name {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-size: 1.5rem;
+  color: #8b0000;
+  font-weight: 900;
+  text-align: center;
+}
+.fruit-img,
+.fruit-content {
+  width: 65%;
+}
+.fruit-img img {
+  width: 100%;
+  height: 30vh;
+  object-fit: cover;
+}
+
+.fruit-value {
+  font-family: "Alan Sans", sans-serif;
+  color: #000000;
+}
+.fruit-label {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: 600;
+}
+.fruit-value-price {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  color: #000000;
+}
+#quantity {
+  width: 40%;
+  border: 1px solid #8b0000;
+  border-radius: 0;
+}
+.btn-size {
+  font-family: "Alan Sans", sans-serif;
+  border-radius: 0;
+  text-transform: uppercase;
+  color: #000000;
+  font-weight: 700;
+}
+.btn-size-buy {
+  font-family: "Alan Sans", sans-serif;
+  border-radius: 0;
+  background-color: #8b0000;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.btn-size-buy:hover {
+  font-family: "Alan Sans", sans-serif;
+  border-radius: 0;
+  background-color: #8b0000;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.stock-msg {
+  font-family: "Alan Sans", sans-serif;
+  font-weight: bold;
+}
+.stock-danger {
+  color: red;
+}
+.stock-good {
+  color: green;
+}
+@media (max-width: 768px) {
+  .fruit-img,
+  .fruit-content {
+    width: 100%;
+  }
+  .fruit-img img {
+    width: 100%;
+    height: 30vh;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 425px) {
+}

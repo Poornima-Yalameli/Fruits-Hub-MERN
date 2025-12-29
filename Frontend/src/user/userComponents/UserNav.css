@@ -1,0 +1,41 @@
+.usernav {
+  background-color: #eaf4fb;
+}
+
+.usernav .logo-tagline {
+  font-family: "Alan Sans", sans-serif;
+  font-size: 0.85rem;
+  color: #8b0000;
+}
+.usernav .navbar-brand {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: 900;
+  color: #8b0000;
+}
+.usernav .navbar-nav .nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.usernav .navbar-brand,
+.usernav .logo-tagline {
+  margin: 0;
+  padding: 0;
+  line-height: 0.9;
+}
+.usernav .nav-link {
+  font-family: "Alan Sans", sans-serif;
+  color: #b30000;
+  font-weight: 500;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 0;
+  font-size: 0.85rem;
+}
+.usernav .btn {
+  font-family: "Alan Sans", sans-serif;
+  width: 7rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 0.85rem;
+}

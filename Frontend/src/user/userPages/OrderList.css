@@ -1,0 +1,23 @@
+.MyOrders {
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+  padding-left: 0;
+  padding-right: 0;
+}
+.orderbox {
+  border: 1px solid #000;
+  box-sizing: border-box;
+  padding: 4px;
+}
+
+.orderID,
+.orderAmount,
+.orderPay,
+.orderName {
+  font-weight: 600;
+}
+.orderbtn {
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: bold;
+}

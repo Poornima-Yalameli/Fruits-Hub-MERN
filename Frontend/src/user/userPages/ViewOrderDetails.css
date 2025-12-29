@@ -1,0 +1,35 @@
+.orderdetails-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 0.75rem;
+}
+
+.orderdetails {
+  border: 1px solid #8b0000;
+  padding: 20px;
+  text-align: center;
+}
+.orderlabel {
+  color: #8b0000;
+  font-family: "Alan Sans", sans-serif;
+  font-weight: bold;
+}
+.ordervalue {
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+}
+.item {
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+  font-weight: bold;
+}
+.userAdd {
+  color: #8b0000;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: bold;
+}
+.orderaddress {
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+  font-weight: bold;
+}

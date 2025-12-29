@@ -1,0 +1,44 @@
+.stock-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #8b0000;
+  height: 100%;
+}
+.stock-name {
+  color: #8b0000;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+.stock-labelAll {
+  font-weight: bold;
+}
+.stock-box button {
+  align-self: flex-start; /* stops stretching */
+}
+.stock-label {
+  color: #000000;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  text-align: center;
+}
+.stock-value {
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+  margin-left: 10px;
+}
+.stock-des {
+  display: flex;
+}
+.fruit-img-card {
+  display: block;
+  border: 1px solid #8b0000;
+  margin: 0 auto;
+  object-fit: cover;
+}
+.stock-btn {
+  border-radius: 0;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: "Zalando Sans Expanded", sans-serif;
+}

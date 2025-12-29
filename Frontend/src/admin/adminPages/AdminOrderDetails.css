@@ -1,0 +1,31 @@
+.adminorderdetails-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 0.75rem;
+}
+.adminorderdetail {
+  border: 1px solid #8b0000;
+  padding: 20px;
+  text-align: center;
+}
+.adminorderlabel {
+  color: #8b0000;
+  font-family: "Alan Sans", sans-serif;
+  font-weight: bold;
+}
+.adminordervalue {
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+}
+.adminorderbtn {
+  border-radius: 0;
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+.adminorderitem {
+  color: #8b0000;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: bold;
+}

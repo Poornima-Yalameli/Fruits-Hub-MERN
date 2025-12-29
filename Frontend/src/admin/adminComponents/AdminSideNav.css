@@ -1,0 +1,76 @@
+.side-nav {
+  width: 200px !important;
+}
+.side-nav .container-fluid {
+  display: flex;
+  flex-direction: column;
+}
+
+.side-nav .navbar-brand {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: 900;
+  color: #8b0000;
+}
+.side-nav .navbar-brand,
+.side-nav .logo-tagline {
+  margin: 0;
+  padding: 0;
+  line-height: 0.9;
+}
+
+.side-nav .nav-link {
+  font-family: "Alan Sans", sans-serif;
+  color: #b30000;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  line-height: 0.5rem;
+  padding-left: 0 !important;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+.side-nav .nav-link:hover {
+  color: #e60000;
+}
+.side-nav .container-fluid,
+.side-nav .navbar-collapse,
+.side-nav .navbar-nav {
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100%;
+}
+.side-nav .nav-item {
+  border-bottom: 1px solid #8b0000;
+  display: block;
+  width: 100%;
+  padding: 0.35rem;
+  text-align: center;
+}
+
+.side-nav .btn {
+  font-family: "Alan Sans", sans-serif;
+  width: 7rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.side-nav .logo-tagline {
+  font-family: "Alan Sans", sans-serif;
+  font-size: 0.85rem;
+  color: #8b0000;
+}
+
+@media (max-width: 576px) {
+  .side-nav {
+    width: 100% !important;
+    min-height: auto;
+    flex-direction: row;
+  }
+  .side-nav .container-fluid {
+    display: flex;
+    flex-direction: row;
+  }
+}

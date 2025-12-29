@@ -1,0 +1,25 @@
+.input-border-change {
+  border: 1px solid #8b0000 !important;
+  border-radius: 0 !important;
+  color: #8b0000 !important;
+}
+
+.header {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  color: #8b0000 !important;
+  font-weight: 900 !important;
+}
+.addfruit-btn {
+  background-color: #8b0000 !important;
+  color: #ffffff !important;
+  font-family: "Alan Sans", sans-serif;
+  border-radius: 0;
+}
+.addfruit-btn:hover,
+.addfruit-btn:focus {
+  background-color: #e60000 !important;
+  color: #ffffff !important;
+}
+.input-border-change::placeholder {
+  color: #8b0000 !important;
+}

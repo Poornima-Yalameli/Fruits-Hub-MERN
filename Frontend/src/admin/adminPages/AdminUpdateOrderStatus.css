@@ -1,0 +1,26 @@
+.updatewrapper {
+  display: flex;
+  justify-content: center;
+  margin: 0.75rem;
+}
+.updateorder {
+  text-align: center;
+  border: 1px solid #8b0000;
+}
+.updatelabel {
+  color: #8b0000;
+  font-family: "Alan Sans", sans-serif;
+  font-weight: bold;
+}
+.updatevalue {
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+}
+.adminupdatebtn {
+  border-radius: 0;
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-top: 0.75rem;
+}

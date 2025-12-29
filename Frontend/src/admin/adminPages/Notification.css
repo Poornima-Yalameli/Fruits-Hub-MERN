@@ -1,0 +1,21 @@
+.notemsg {
+  color: #000000;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: bold;
+}
+
+.noteidlabel {
+  color: #8b0000;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: 500;
+}
+
+.noteidvalue {
+  color: #000000;
+  font-family: "Alan Sans", sans-serif;
+}
+
+.notetime {
+  color: #8b0000;
+  font-weight: 600;
+}

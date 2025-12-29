@@ -1,0 +1,12 @@
+.admin-f-content {
+  text-align: center;
+  color: #be0000;
+  font-weight: 700;
+}
+.admin-link {
+  color: #8b0000;
+  text-decoration: none;
+  text-transform: capitalize;
+  font-family: "Alan Sans", sans-serif;
+  font-weight: 900;
+}
